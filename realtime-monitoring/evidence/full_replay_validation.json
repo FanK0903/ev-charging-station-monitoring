@@ -1,0 +1,25 @@
+{
+  "scope": "Full 136,991-event MQTT replay on an isolated extracted copy; final canonical database and dataset event stream were copied from the validated run.",
+  "run_id": "20261103T061822202535Z",
+  "passed": true,
+  "published": 136991,
+  "received": 136991,
+  "accepted_receipts": 136991,
+  "accepted_facts": 136991,
+  "event_types": {
+    "meter": 122931,
+    "price_update": 5978,
+    "session_end": 4041,
+    "session_start": 4041
+  },
+  "subscriber_errors": 0,
+  "publisher_subscriber_ids_match": true,
+  "publisher_unique_ids": 136991,
+  "minimum_publish_interval_seconds": 0.10002808296121657,
+  "completed_sessions": 4041,
+  "total_metered_kwh": 102512.451,
+  "source_zip_sha256": "a9d8d3f0e0762f58c1b8649c956870ac132d7a0c43d283034fe3d33ccf4ff62d",
+  "publisher_log_sha256": "571de1a2fd89ef8168fc29558217957845bb963379328995565f97cb3aa7ad1c",
+  "subscriber_log_sha256": "73e0376373600b38989932c76caacd6065a58c5e6f29044a52dbe33895c8c3df",
+  "note": "Full publisher/subscriber logs are retained in the separate local audit directory and intentionally excluded from this submission package. The six-session browser validation run remains under outputs/runs/20261103_validation/."
+}

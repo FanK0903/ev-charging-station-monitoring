@@ -1,0 +1,21 @@
+name: comp5339-a2
+services:
+  broker:
+    image: eclipse-mosquitto:2
+    ports:
+      - "127.0.0.1:1883:1883"
+    volumes:
+      - ./mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+  app:
+    build:
+      context: ..
+      dockerfile: config/Dockerfile
+    depends_on:
+      - broker
+    environment:
+      MQTT_HOST: broker
+      DASHBOARD_HOST: 0.0.0.0
+    ports:
+      - "127.0.0.1:8765:8765"
+    volumes:
+      - ../outputs:/app/outputs

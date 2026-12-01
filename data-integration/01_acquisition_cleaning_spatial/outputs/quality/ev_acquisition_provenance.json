@@ -1,0 +1,12 @@
+{
+  "checked_utc": "2026-09-25T13:17:35.729777+00:00",
+  "discovery_endpoint": "https://opendata.transport.nsw.gov.au/data/api/3/action/package_show?id=ev-charging-locations",
+  "discovery_error": null,
+  "acquisition_route": "pinned_verified_official_resource_fallback",
+  "cache_reused": true,
+  "resource_id": "7bbb6461-e52d-4fe7-ace4-a15c30198de0",
+  "url": "https://opendata.transport.nsw.gov.au/data/dataset/be1c4de4-4517-4bd0-8a09-2965ddfc7179/resource/7bbb6461-e52d-4fe7-ace4-a15c30198de0/download/ev_20251216.csv",
+  "sha256": "43970e7751b951ab459a1be7bfd6141756c60ff8aa797debf11c5a597109865a",
+  "bytes": 283033,
+  "historical_currency": "PARTIALLY SUPPORTED, not authenticated"
+}

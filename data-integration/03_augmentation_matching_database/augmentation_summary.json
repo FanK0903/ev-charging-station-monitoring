@@ -1,0 +1,64 @@
+{
+  "dc_records": 433,
+  "dc_exact_coordinate_location_proxies": 430,
+  "accepted_records": 225,
+  "accepted_augmented_exact_coordinate_locations": 225,
+  "record_coverage_pct": 51.96,
+  "exact_coordinate_location_proxy_coverage_pct": 52.33,
+  "locations_with_new_attributes": 225,
+  "locations_without_new_attributes": 0,
+  "augmentation_sources": {
+    "Evie official locator": 82,
+    "Open Charge Map": 65,
+    "Ampol official locator": 29,
+    "BP official retail locator": 29,
+    "Exploren official locator": 20
+  },
+  "new_attribute_counts": {
+    "access_conditions": 73,
+    "charging_bay_count": 29,
+    "charging_unit_count": 20,
+    "host_opening_hours": 29,
+    "host_site_name": 2,
+    "operational_status": 147,
+    "plug_types": 176,
+    "power_kw": 1,
+    "pricing": 144
+  },
+  "raw_high_risk_accepted": 4,
+  "unresolved_high_risk_accepted": 0,
+  "methodology": {
+    "candidate_radius_m": 1000,
+    "address_similarity_threshold": 0.85,
+    "close_support_distance_m": 100,
+    "supported_competition_score_band": 10,
+    "general_acceptance_rules_changed": false,
+    "location_definition": "distinct exact numeric latitude/longitude pair used as a reproducible DC location proxy",
+    "location_proxy_limitation": "Exact coordinate pairs are a reproducible proxy for charger locations and are not claimed to represent unique physical charging sites.",
+    "official_location_proxy_metric": "225/430 = 52.33% exact-coordinate location-proxy coverage"
+  },
+  "duplicate_site_audit": {
+    "external_sites_mapping_to_multiple_charger_records": 12,
+    "pairs_assessed_as_distinct_installations_within_same_broader_site": 1,
+    "pairs_assessed_as_duplicate_or_near_duplicate_physical_location_representations": 11,
+    "illustrative_consolidated_numerator": 214,
+    "illustrative_consolidated_denominator": 419,
+    "illustrative_consolidated_coverage_pct": 51.07,
+    "official_metric_changed": false,
+    "note": "The illustrative 214/419 metric is not official because unmatched records have not undergone equivalent near-duplicate auditing. The official reproducible metric remains 225/430 = 52.33%."
+  },
+  "input_sha256": {
+    "person_a_ev_sa4.csv": "c0de769704fd937ea6156a42e934267505161eefe87eba8d49e01bffd942a852",
+    "external_augmentation_input.csv": "4d31f7c622aad6680b743f7935dadb08e314ef0ac7fa1be913b9db0a01a92d0e"
+  },
+  "validation": {
+    "pk_fk": "PASS",
+    "view_cardinality": "PASS",
+    "spatial_checks": "PASS",
+    "raw_attribute_preservation": "PASS",
+    "ddl_rebuild": "PASS",
+    "chargers": 1958,
+    "charger_augmentation": 225,
+    "ev_chargers": 1958
+  }
+}

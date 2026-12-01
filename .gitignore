@@ -1,0 +1,23 @@
+.DS_Store
+.idea/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+*.log
+*.duckdb.wal
+building.duckdb
+data-integration/01_acquisition_cleaning_spatial/data/raw/abs/extracted/
+realtime-monitoring/outputs/*
+!realtime-monitoring/outputs/database/
+realtime-monitoring/outputs/database/*
+!realtime-monitoring/outputs/database/comp5339_assignment2.duckdb
+
+# External API responses may contain contacts and user comments.
+data-integration/02_external_augmentation_acquisition/data/raw/augmentation/openchargemap/poi_au_page_*.json
+data-integration/01_acquisition_cleaning_spatial/data/raw/ev/catalogue.json
+data-integration/01_acquisition_cleaning_spatial/data/raw/ev/discovery.json

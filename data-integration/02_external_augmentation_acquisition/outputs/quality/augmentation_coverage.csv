@@ -1,0 +1,9 @@
+metric,value,unit,definition
+official_dc_records,433,records,Cleaned EV records classified as DC
+official_dc_unique_coordinate_locations,430,locations,Unique official DC coordinate pairs
+external_nsw_candidate_records,283,records,NSW Open Charge Map candidate records
+external_nsw_unique_coordinate_locations,281,locations,Unique external candidate coordinate pairs
+external_candidates_with_plug_types,283,records,Candidates containing the new plug_types attribute
+external_attribute_availability_pct,100.0,percent,Plug-type availability within the external candidate dataset
+pre_match_candidate_pool_ratio_pct,65.35,percent,External candidate locations divided by official DC locations; not final matched coverage
+exact_matched_coverage_status,Pending downstream matching,status,"Final coverage requires name, address and coordinate matching in the integration stage"

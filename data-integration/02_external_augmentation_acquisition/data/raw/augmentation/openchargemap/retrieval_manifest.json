@@ -1,0 +1,30 @@
+{
+  "source": "Open Charge Map",
+  "endpoint": "https://api.openchargemap.io/v3/poi/",
+  "manifest_created_utc": "2026-09-25T13:17:54.083593+00:00",
+  "request_parameters": {
+    "output": "json",
+    "countrycode": "AU",
+    "maxresults": 1000,
+    "compact": false,
+    "verbose": true,
+    "sortby": "id_asc"
+  },
+  "api_key_in_output": false,
+  "pages_downloaded": 2,
+  "records_downloaded": 1367,
+  "first_external_id": 8745,
+  "last_external_id": 509127,
+  "raw_files": [
+    {
+      "filename": "poi_au_page_001.json",
+      "bytes": 5684916,
+      "sha256": "7dbd172180f4150e093abad8c3d01e5a0e1e927b5d1659b3bfd7919b5e22cabd"
+    },
+    {
+      "filename": "poi_au_page_002.json",
+      "bytes": 1825398,
+      "sha256": "e58a722cee7a49b0f8bb830b0389d5c6c344b4c0bec1a226cd74a3b65ea64655"
+    }
+  ]
+}

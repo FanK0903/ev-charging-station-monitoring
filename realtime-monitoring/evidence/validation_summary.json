@@ -1,0 +1,93 @@
+{
+  "generation": {
+    "run_id": "outputs",
+    "stations": 427,
+    "hourly_prices": 10248,
+    "sessions": 4041,
+    "meter_rows": 122931,
+    "event_counts": {
+      "price_update": 5978,
+      "session_start": 4041,
+      "meter": 122931,
+      "session_end": 4041
+    },
+    "unchanged_prices_removed": 4270,
+    "fixture_counts": {
+      "price_update": 427,
+      "session_start": 6,
+      "meter": 175,
+      "session_end": 6
+    },
+    "generation": {
+      "start": "2026-09-01",
+      "days": 1,
+      "seed": 5339,
+      "sessions_per_connector_day": [
+        2.7,
+        2.7
+      ],
+      "meter_every_minutes": 1
+    }
+  },
+  "mqtt": {
+    "published": 614,
+    "event_counts": {
+      "price_update": 427,
+      "session_start": 6,
+      "meter": 175,
+      "session_end": 6
+    },
+    "receipts": 614,
+    "fact_states": {
+      "accepted": 614
+    },
+    "sessions": 6,
+    "completed": 6
+  },
+  "minimum_publish_interval_seconds": 0.10004233400104567,
+  "a1_preserved": {
+    "charger_augmentation": 225,
+    "chargers": 1958,
+    "sa4_regions": 28
+  },
+  "schema_and_constraints_unchanged": true,
+  "csv_reproducibility": "Four generated CSVs byte-identical in two independent executions",
+  "station_usage": [
+    [
+      "010231b6b2d3fd1947c6e33e1e2c24a66e970d54eae7649406ef5ce3fc036506",
+      3,
+      84.674
+    ],
+    [
+      "00f73a5a629be59a585dfc856089147ed8177e82220c85e9c6c987ecef23cba9",
+      3,
+      92.87
+    ]
+  ],
+  "browser_checks": [
+    "Two station marker clicks with independent historical metrics",
+    "Session start, meter updates and end observed",
+    "Active selector preserved across refresh; curve grew from 15 to 25 readings",
+    "Chart instances: 2 while popup open, 1 after close; reopen succeeded",
+    "No browser console errors observed"
+  ],
+  "limits": [
+    "Full 136991-event MQTT replay not performed",
+    "Docker image rebuild and prolonged load tests not repeated",
+    "Online map/chart assets still required"
+  ],
+  "changed_code": [
+    "code/prepare_data.py",
+    "code/dashboard.py",
+    "code/run_project.ipynb"
+  ],
+  "english_text_check": true,
+  "original_project_matches_original_zip": true,
+  "changed_source_files": [
+    "README.md",
+    "code/run_project.ipynb",
+    "code/prepare_data.py",
+    "code/dashboard.py",
+    "inputs/stations.csv"
+  ]
+}

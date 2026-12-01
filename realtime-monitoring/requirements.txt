@@ -1,0 +1,5 @@
+duckdb==1.5.5
+paho-mqtt==2.1.0
+jupyterlab==4.6.5
+ipykernel==7.4.0
+pytz==2026.6

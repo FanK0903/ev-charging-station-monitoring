@@ -1,0 +1,21 @@
+{
+  "scope": "External retrieval, candidate preparation and pre-matching coverage",
+  "external_source": "Open Charge Map API v3",
+  "new_attribute": "plug_types",
+  "candidate_file": "data/interim/ocm_nsw_candidates.csv",
+  "coverage_file": "outputs/quality/augmentation_coverage.csv",
+  "issues_file": "outputs/quality/external_candidate_issues.csv",
+  "raw_cache_directory": "data/raw/augmentation/openchargemap",
+  "retrieval_manifest": "data/raw/augmentation/openchargemap/retrieval_manifest.json",
+  "candidate_records": 283,
+  "candidate_location_proxy": 281,
+  "official_dc_location_proxy": 430,
+  "pre_match_candidate_pool_ratio_pct": 65.35,
+  "attribute_availability_pct": 100.0,
+  "candidate_issue_records": 22,
+  "limitations": [
+    "The candidate-pool ratio is not final matched coverage.",
+    "Exact augmentation coverage requires downstream record matching.",
+    "Open Charge Map is contributor-maintained and may contain incomplete or outdated records."
+  ]
+}

@@ -1,0 +1,24 @@
+Source provenance
+EV official metadata: https://opendata.transport.nsw.gov.au/data/api/3/action/package_show?id=ev-charging-locations
+EV download: https://opendata.transport.nsw.gov.au/data/dataset/be1c4de4-4517-4bd0-8a09-2965ddfc7179/resource/7bbb6461-e52d-4fe7-ace4-a15c30198de0/download/ev_20251216.csv
+EV resource ID: 7bbb6461-e52d-4fe7-ace4-a15c30198de0
+EV filename: ev_20251216.csv
+EV created: 2024-09-13T01:49:05.536121
+EV resource last modified: 2026-04-20T00:33:22.518559
+EV description: Effective 20 April 2026
+EV retrieval UTC: 2026-09-22T14:40:58.627788+00:00
+EV size: 283033 bytes
+EV SHA256: 43970e7751b951ab459a1be7bfd6141756c60ff8aa797debf11c5a597109865a
+December historical currency: PARTIALLY SUPPORTED, not authenticated.
+History: December-named XLSX on 19 April 2026, current CSV on 20 April.
+Historical XLSX URL now serves current CSV; government mirrors are not independent archives.
+
+ABS publication: https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-4-july-2026-june-2031/access-and-downloads/digital-boundary-files
+ABS download: https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-4-july-2026-june-2031/access-and-downloads/digital-boundary-files/SA4_2026_AUST_SHP_GDA2020.zip
+ASGS Edition 4, July 2026–June 2031; SA4; EPSG:7844
+ABS retrieval UTC: 2026-09-22T14:41:00.323026+00:00
+ABS size: 29543412 bytes
+ABS SHA256: d2df15ee57dac089457fd6ff27e342d4f6286ab0dbc587fff20cf05664657323
+
+EV source datum: not explicitly documented; EPSG:4326 is a processing assumption.
+Clontarf remains unmatched; no automatic nearest-region assignment.

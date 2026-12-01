@@ -1,0 +1,22 @@
+{
+  "published": 614,
+  "stored_events": 614,
+  "fact_counts": {
+    "meter": 175,
+    "price_update": 427,
+    "session_end": 6,
+    "session_start": 6
+  },
+  "fact_states": {
+    "accepted": 614
+  },
+  "delivery_counts": {
+    "received": 614,
+    "accepted": 614
+  },
+  "usage": {
+    "started": 6,
+    "completed": 6,
+    "metered_kwh": 177.544
+  }
+}

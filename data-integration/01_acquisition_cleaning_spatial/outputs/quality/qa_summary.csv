@@ -1,0 +1,30 @@
+metric,value
+Raw records,1958.0
+Cleaned records,1958.0
+Exact duplicates removed,0.0
+Missing coordinates,0.0
+Invalid coordinates,0.0
+Suspicious coordinates,0.0
+Raw operator count,50.0
+Cleaned operator count,48.0
+AC count,1427.0
+DC count,433.0
+Upcoming count,98.0
+Missing site names,1438.0
+Address/postcode conflicts,24.0
+Shared-coordinate records,38.0
+Shared-coordinate groups,18.0
+Distinct-observation groups,2.0
+Unresolved shared-coordinate groups,16.0
+Valid spatial records,1958.0
+Direct SA4 matches,1957.0
+Boundary-case overrides,0.0
+Unmatched SA4 records,1.0
+Ambiguous records,0.0
+Final SA4 match rate (%),99.94892747701736
+Power: explicit_kw,1315.0
+Power: current_type_in_power_field,522.0
+Power: compound_configuration,99.0
+Power: missing_unit,22.0
+Power: missing,0.0
+Power: other_unparseable,0.0

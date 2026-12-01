@@ -1,0 +1,3 @@
+# ER figure scope
+
+`ER_relationships_report.png` shows every declared foreign-key relationship among the physical A1 and A2 tables. It omits two physical tables with no foreign keys: `event_receipts` (per-delivery audit trail) and `a2_schema_migrations` (migration version ledger). They are included in `schema.sql` and `ER_catalog.md`. The figure's arrows run from parent to child; child-to-parent minimum is 1 for non-null FKs, except nullable `chargers.SA4_CODE26`, which permits 0..1 SA4 region. Parent-side minimum is 0. Event type and session transitions are enforced by EventStore, not all by the database.
